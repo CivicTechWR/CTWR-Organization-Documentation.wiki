@@ -9,7 +9,7 @@ plugins:
   - awesome-pages
 
 nav:
-  - Home: Home.md
+  - Home: index.md
   - Location Solicitation: Location-Solicitation.md
   - Meeting Minutes: Meeting-Minutes.md
   - Organizational Account Info: Organizational-Account-Info.md
