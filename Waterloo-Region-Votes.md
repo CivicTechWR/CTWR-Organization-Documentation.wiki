@@ -29,7 +29,7 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 
 # How to Start the Next Election
 
-TODO
+TODO...
 
 # Similar Projects
 
