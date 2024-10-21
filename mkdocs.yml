@@ -1,7 +1,6 @@
 ---
 site_name: CTWR Organization Documentation
 repo_url: https://github.com/CivicTechWR/CTWR-Organization-Documentation
-docs_dir: docs
 theme:
   name: material
 
@@ -23,3 +22,6 @@ markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.superfences
+
+# Use Home.md as the index
+use_directory_urls: false
