@@ -24,6 +24,7 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 # Future Elections
 
 * [45th Federal election](https://en.wikipedia.org/wiki/45th_Canadian_federal_election) (October 20, 2025 or earlier)
+  - https://github.com/CivicTechWR/WRVotesFed2025
 * [44th Ontario election](https://en.wikipedia.org/wiki/44th_Ontario_general_election) (June 4, 2026 or earlier)
 * 2026 municipal election (October 26, 2026)
 
