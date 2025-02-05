@@ -33,12 +33,17 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 # How to Start the Next Election
 
 1. Fork the most recent repository
-2. Update the ward or riding information.
-3. Clear out existing candidates, new, media.
-4. Update the election information. (i.e., dates, type)
-5. Update the candidate information
-6. Update the waterlooregionvotes.org domain to the new repository
-7. ...
+1. Remove the `Winners` menu link, 
+1. Update the ward or riding information.
+  * `docs/_data/internal/menu-layout.yml`
+1. Clear out existing candidates, new, media.
+1. Update the election information. (i.e., dates, type)
+1. Update the candidate information
+1. Update the waterlooregionvotes.org domain to the new repository
+1. ...
+
+# How to Finish the Election
+1. Add `Winners` link back to the menu at `docs/_data/internal/menu-layout.yml`
 
 # Similar Projects
 
