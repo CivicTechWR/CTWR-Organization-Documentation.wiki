@@ -20,7 +20,7 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 * :white_check_mark: [2022 municipal election](https://en.wikipedia.org/wiki/2022_Ontario_municipal_elections) (October 24, 2022)
   - https://github.com/CivicTechWR/WRVotesMunicipal2022
   - https://civictechwr.github.io/WRVotesMunicipal2022/
-* :o: [2025 federal election](https://en.wikipedia.org/wiki/44th_Ontario_general_election) (February 27, 2025)
+* :o: [2025 provincial election](https://en.wikipedia.org/wiki/44th_Ontario_general_election) (February 27, 2025)
   - https://github.com/CivicTechWR/WRVotesProv2025
   - https://civictechwr.github.io/WRVotesProv2025/
 
