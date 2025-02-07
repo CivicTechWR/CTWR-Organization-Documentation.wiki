@@ -33,17 +33,36 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 # How to Start the Next Election
 
 1. Fork the most recent repository
-1. Remove the `Winners` menu link, 
-1. Update the ward or riding information.
-  * `docs/_data/internal/menu-layout.yml`
-1. Clear out existing candidates, new, media.
-1. Update the election information. (i.e., dates, type)
-1. Update the candidate information
-1. Update the waterlooregionvotes.org domain to the new repository
-1. ...
+2. Enable the "Actions" on the forked repository
+3. Enable "Pages" on the forekd Repository
+  * Settings
+  * Pages
+  * Enable for "Github Actions"
+4. Update README
+  * update the year
+  * update the election type: Federal, Provincial, Municipal
+5. Update `docs/_config.yml`
+  * update `description`
+  * select the correct `election_type`
+  * set `election_over` to `false`
+  * set `election_date` to the date of this election
+6. Clear out existing candidates, new, media.
+  * `docs/_data/sync/events.csv`
+  * `docs/_data/sync/media.csv`
+  * `docs/_data/sync/nominees.csv`
+  * copy the right position file into place
+    - `docs/_data/sync/fedprov-position-tags.csv`
+    - `docs/_data/sync/municipality-position-tags.csv`
+    - `docs/_data/sync/position-tags.csv`
+7. Update the candidate information
+  * `docs/_data/sync/nominees.csv`
+8. Update `docs/resources/open-data.md` with OpenData nomineed source links.
+9. Update the waterlooregionvotes.org domain to the new repository
 
 # How to Finish the Election
-1. Add `Winners` link back to the menu at `docs/_data/internal/menu-layout.yml`
+1. Flag all the winners in `docs/_data/sync/nominees.csv`
+2. Update `docs/_config.yml`
+  * set `election_over` to `true`
 
 # Similar Projects
 
