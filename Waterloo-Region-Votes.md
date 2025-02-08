@@ -7,7 +7,7 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 
 * :x: [2018 provincial election](https://en.wikipedia.org/wiki/2018_Ontario_general_election) (June 7, 2018)
 * :white_check_mark: [2018 municipal election](https://en.wikipedia.org/wiki/2018_Ontario_municipal_elections) (October 22, 2018)
-  - https://github.com/CivicTechWR/WRvoteshttps://github.com/CivicTechWR/CTWR-OrgOrg/wiki/_new
+  - https://github.com/CivicTechWR/WRvotes
   - https://2018-municipal.waterlooregionvotes.org/
   - https://civictechwr.github.io/WRVotes/
 * :white_check_mark: [2019 Federal election](https://en.wikipedia.org/wiki/2019_Canadian_federal_election)
