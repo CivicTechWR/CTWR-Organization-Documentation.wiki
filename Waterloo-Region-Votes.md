@@ -32,32 +32,42 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 
 # How to Start the Next Election
 
-1. Fork the most recent repository
+1. Fork the most recent election repository
 2. Enable the "Actions" on the forked repository
-3. Enable "Pages" on the forekd Repository
-  * Settings
-  * Pages
-  * Enable for "Github Actions"
+3. Enable "Pages" on the forked Repository
+   * Settings
+   * Pages
+   * Enable for "Github Actions"
 4. Update README
-  * update the year
-  * update the election type: Federal, Provincial, Municipal
+   * update the year
+   * update the election type: Federal, Provincial, Municipal
 5. Update `docs/_config.yml`
-  * update `description`
-  * select the correct `election_type`
-  * set `election_over` to `false`
-  * set `election_date` to the date of this election
+   * update `description`
+   * select the correct `election_type`
+   * set `election_over` to `false`
+   * set `election_date` to the date of this election
 6. Clear out existing candidates, new, media.
-  * `docs/_data/sync/events.csv`
-  * `docs/_data/sync/media.csv`
-  * `docs/_data/sync/nominees.csv`
-  * copy the right position file into place
-    - `docs/_data/sync/fedprov-position-tags.csv`
-    - `docs/_data/sync/municipality-position-tags.csv`
-    - `docs/_data/sync/position-tags.csv`
+   * `docs/_data/sync/events.csv`
+   * `docs/_data/sync/media.csv`
+   * `docs/_data/sync/nominees.csv`
+   * copy the right position file into place
+     - `docs/_data/sync/fedprov-position-tags.csv`
+     - `docs/_data/sync/municipality-position-tags.csv`
+     - `docs/_data/sync/position-tags.csv`
 7. Update the candidate information
-  * `docs/_data/sync/nominees.csv`
+   * `docs/_data/sync/nominees.csv`
 8. Update `docs/resources/open-data.md` with OpenData nomineed source links.
 9. Update the waterlooregionvotes.org domain to the new repository
+   - in the domain host UI
+     * create/update a CNAME domain record for `YYYY-ELECTION_TYPE.waterlooregionvotes.org` for the last election to redirect to `civictech.github.io`
+      * create CNAME record for `YYYY-ELECTION_TYPE.waterlooregionvotes.org` for the current election to redirect to `waterlooregionvotes.org`
+   - change CNAME files in last election repo to `YYYY-ELECTION_TYPE.waterlooregionvotes.org`
+   - run the Github action to re-generate the pages
+   - in the current election go to Settings > Pages and ensure "Custom Domain" is set to `waterlooregionvotes.org`
+   - run the Github action to re-generate the pages
+   - wait (this can take between 10 to 60 minutes to propagate)
+   - load https:://waterlooregionvotes.org and verify that it correctly displays the current election
+   - load https://YYYY-ELECTION_TYPE.waterlooregionvotes.org and verify that it correctly displays the last election
 
 # How to Finish the Election
 1. Flag all the winners in `docs/_data/sync/nominees.csv`
