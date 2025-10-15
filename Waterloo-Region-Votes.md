@@ -78,3 +78,4 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 
 There are other projects/groups which are similar to WRVotes, but in other locations:
 * https://candidates.democracyclub.org.uk/
+* https://votemate.org/
