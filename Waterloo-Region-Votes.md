@@ -20,15 +20,15 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 * :white_check_mark: [2022 municipal election](https://en.wikipedia.org/wiki/2022_Ontario_municipal_elections) (October 24, 2022)
   - https://github.com/CivicTechWR/WRVotesMunicipal2022
   - https://civictechwr.github.io/WRVotesMunicipal2022/
-* :o: [2025 provincial election](https://en.wikipedia.org/wiki/44th_Ontario_general_election) (February 27, 2025)
+* :white_check_mark: [2025 provincial election](https://en.wikipedia.org/wiki/44th_Ontario_general_election) (February 27, 2025)
   - https://github.com/CivicTechWR/WRVotesProv2025
   - https://civictechwr.github.io/WRVotesProv2025/
+* :x: [45th Federal election](https://en.wikipedia.org/wiki/45th_Canadian_federal_election) (April 28, 2025)
+  - https://github.com/CivicTechWR/WRVotesFed2025
+  - we did not cover this election, but did post a place holder page with links to other resources
 
 # Future Elections
-
-* [45th Federal election](https://en.wikipedia.org/wiki/45th_Canadian_federal_election) (October 20, 2025 or earlier)
-  - https://github.com/CivicTechWR/WRVotesFed2025
-* 2026 municipal election (October 26, 2026)
+* [2026 municipal election](https://en.wikipedia.org/wiki/2026_Ontario_municipal_elections) (October 26, 2026)
 
 # How to Start the Next Election
 
