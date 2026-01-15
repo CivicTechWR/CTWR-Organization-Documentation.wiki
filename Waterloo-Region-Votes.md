@@ -79,3 +79,46 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 There are other projects/groups which are similar to WRVotes, but in other locations:
 * https://candidates.democracyclub.org.uk/
 * https://votemate.org/
+
+
+# Boundaries and Legal Liability
+
+- Use Wikidata for the backend data
+- Try to generate Wikipedia pages for people where appropriate?
+  + Contact info
+  + Where they will run
+- Maybe this is a separate project from WRV?
+
+- Are we producing content for candidates vs just linking to existing content others produce
+  + Stratford gave candidates questionnaires
+  + Votemate gets candidates to enter their own information
+
+- In 2018 Hayley emailed all the candidates
+
+- Things to ask of candidates 
+  + Permission to use headshots
+
+- Digital Presence Guide
+  + Lives on Github
+  + Desire to publish something
+  + AMO may have a guide
+  + How to maintain uniformity across digital presences
+
+- What information is important for us?
+  + Separate email, social media
+  + Website or landing page
+
+- Do we post news?
+  + Outlets, paywalls, etc
+  + Opinion vs news
+
+- Can we do outreach to media?
+  + Farwell, etc
+  + Can we figure out how people vote and make decisions?
+
+- How do I decide?
+  + Should we make recommendations?
+  + Can we make recommendations based on our experience?
+
+
+
