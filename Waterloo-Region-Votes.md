@@ -79,16 +79,11 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 There are other projects/groups which are similar to WRVotes, but in other locations:
 * https://candidates.democracyclub.org.uk/
 * https://votemate.org/
+* 
 
 
 # Boundaries and Legal Liability
 
-- Use Wikidata for the backend data
-- Try to generate Wikipedia pages for people where appropriate?
-  + Contact info
-  + Where they will run
-- Maybe this is a separate project from WRV?
-- Getting into content generation gets us closer to being liable
 
 - Are we producing content for candidates vs just linking to existing content others produce?
   + Stratford gave candidates questionnaires
@@ -108,7 +103,16 @@ There are other projects/groups which are similar to WRVotes, but in other locat
   + Do we need a privacy policy? A terms of use?
   + Do we need to lawyer up pre-emptively? How much would that cost?
 
-## Possible initiatives
+## Possible initiatives/side projects
+
+
+- Use Wikidata for the backend data
+- Try to generate Wikipedia pages for people where appropriate?
+  + Contact info
+  + Where they will run
+- Maybe this is a separate project from WRV?
+- Getting into content generation gets us closer to being liable
+- Example wikidata: https://www.wikidata.org/wiki/Q137678809
 
 - Digital Presence Guide
   + Lives on Github
