@@ -88,42 +88,52 @@ There are other projects/groups which are similar to WRVotes, but in other locat
   + Contact info
   + Where they will run
 - Maybe this is a separate project from WRV?
+- Getting into content generation gets us closer to being liable
 
-- Are we producing content for candidates vs just linking to existing content others produce
+- Are we producing content for candidates vs just linking to existing content others produce?
   + Stratford gave candidates questionnaires
   + Votemate gets candidates to enter their own information
 
-- In 2018 Hayley emailed all the candidates
+- In 2018 Hayley emailed all the candidates. In 2022 Jane did. Probably we repeat this. 
 
 - Things to ask of candidates 
   + Permission to use headshots
+
+- Do we post news?
+  + Outlets, paywalls, etc
+  + Opinion vs news
+  + Do Substacks count as news?
+
+- What do we do if we get a cease and desist?
+  + Do we need a privacy policy? A terms of use?
+  + Do we need to lawyer up pre-emptively? How much would that cost?
+
+## Possible initiatives
 
 - Digital Presence Guide
   + Lives on Github
   + Desire to publish something
   + AMO may have a guide
   + How to maintain uniformity across digital presences
-
-- What information is important for us?
-  + Separate email, social media
-  + Website or landing page
-
-- Do we post news?
-  + Outlets, paywalls, etc
-  + Opinion vs news
+  +  What information is important for us?
+    * Separate email, social media
+    * Website or landing page
 
 - Can we do outreach to media?
   + Farwell, etc
   + Can we figure out how people vote and make decisions?
 
 - How do I decide?
-  + Should we make recommendations?
-  + Can we make recommendations based on our experience?
+  + Should we make recommendations? No - not for particular candidates.
+  + Can we make recommendations based on our experience? (eg do all-candidates meetings first)
 
 - How do people vote? Why don't they vote?
   + Make a survey
-  + How do you reach out to the broader community?
+  + How do you reach out to the broader community? We don't just want political nerds.
   + People to contact:
     * Sam on One Million Neighbours
     * Melissa at Citified
+    * Alex at TL;WR
+    * Mike Farwell
+  + If we make a survey we need to design it to get the best information
 
