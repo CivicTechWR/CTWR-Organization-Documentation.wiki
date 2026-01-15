@@ -120,5 +120,10 @@ There are other projects/groups which are similar to WRVotes, but in other locat
   + Should we make recommendations?
   + Can we make recommendations based on our experience?
 
-
+- How do people vote? Why don't they vote?
+  + Make a survey
+  + How do you reach out to the broader community?
+  + People to contact:
+    * Sam on One Million Neighbours
+    * Melissa at Citified
 
