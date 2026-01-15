@@ -77,9 +77,14 @@ In Waterloo Region municipal elections are the most critical for use to cover, b
 # Similar Projects
 
 There are other projects/groups which are similar to WRVotes, but in other locations:
-* https://candidates.democracyclub.org.uk/
-* https://votemate.org/
-* 
+- UK - https://candidates.democracyclub.org.uk/
+- BC, mostly - https://votemate.org/
+- Toronto: <https://www.knowyourvote.to/>
+- Durham: <https://www.liamnichols.ca/> (Link dead. Archived here: https://web.archive.org/web/20220803143612/https://www.liamnichols.ca/ )
+- Halton: <https://www.haltonregionvotes.org/> (Link dead. Archived here: https://web.archive.org/web/20230123115107/https://www.haltonregionvotes.org/ )
+- Grey Highlands: <https://www.votegrey.ca/>
+- Stratford: <https://sites.google.com/stratford2018.com/2022>
+- US: <https://votegpt.co/>
 
 
 # Boundaries and Legal Liability
