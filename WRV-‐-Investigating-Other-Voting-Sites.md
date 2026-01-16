@@ -1,3 +1,5 @@
+
+
 waterlooregionvotes.org 2022
 ----------------------------
 
@@ -51,3 +53,9 @@ waterlooregionvotes.org 2022
 - They conducted surveys and sent them out to all candidates. So they produced content.
 
 ## US: <https://votegpt.co/>
+
+
+Resources
+---------
+
+Sukhi's feedback: https://www.figma.com/design/Wpmg3MHeQpqEAX99nHBJK1j1/wrvotes?node-id=579-2190
