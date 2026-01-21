@@ -123,14 +123,6 @@
 
 ### Interesting
 
-## Grey Highlands: <https://www.votegrey.ca/>
-
-### Likes
-- Clean styling for election results
-- Concisely shows candidate positions
-
-### Dislikes
-- Candidate menus have a lot of visual elements 
 
 ## Stratford: <https://sites.google.com/stratford2018.com/2022>
 
@@ -159,10 +151,12 @@
 now redirects to ourleague.ca - Grey Highlands Municipal League
  
 Older snapshot: https://web.archive.org/web/20221020161500/https://www.votegrey.ca/
- 
 
 ### Likes
  
+
+- Clean styling for election results
+- Concisely shows candidate positions
 - They have an events calendar
 - They link to meeting recordings
 - Their results bar graphs are really nice
@@ -174,7 +168,8 @@ Older snapshot: https://web.archive.org/web/20221020161500/https://www.votegrey.
 - They don't have a good archive of past election info
 - Not sure I love the woodgrain background on the PDF
 - They mush all the school board candidates into one category. (Maybe that is appropriate?)
- 
+- Candidate menus have a lot of visual elements  
+
 ### Interesting
 - They sent out two (?) mailers to every voter. One asked people to run, and the other showed people who voted.
 - They did a retrospective of how well they performed: https://ourleague.ca/breaking-records
