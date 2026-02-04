@@ -8,7 +8,7 @@ The current/last election page will be found at:
 
 ## How to Start the Next Election
 
-Moved to `README.md` of the repo. 
+Moved to `README-updating.md` of the repo. 
 
 # Similar Projects
 
