@@ -1,0 +1,1 @@
+Notes on outreach activities
