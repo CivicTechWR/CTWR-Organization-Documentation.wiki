@@ -64,10 +64,6 @@ They may also feature/do an enviro scan of local voting initiatives.
 # Know Your Vote TO
 Rabia and Nan at TPL
 
-# Nan Davies / Hayley Rutherford — 25 min Meeting (ET, M-F)
-
-Tue, 10 Feb 26 · Nan Davies
-
 ### TPL Civic Engagement Structure
 
 - Rabia’s purview covers civic engagement at branches
