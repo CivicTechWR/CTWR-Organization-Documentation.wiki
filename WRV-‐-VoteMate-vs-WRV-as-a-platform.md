@@ -9,9 +9,16 @@
 
 ## Pros
 
+- We are good for capturing events and other media that is otherwise ephemeral
+  + But is this good for voters?
+
 ## Cons
 
 # Considerations
+
+- What to do for low-info voters vs high-info ones?
+  + Is there a way to ACTUALLY help low-info voters?
+
 
 # Outstanding Questions
 
