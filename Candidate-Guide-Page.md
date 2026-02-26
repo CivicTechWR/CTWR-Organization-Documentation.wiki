@@ -59,4 +59,11 @@ Township of Woolwich Election information: https://www.woolwich.ca/learn-about/e
 
 Register of Future Voters: https://www.registertovoteon.ca/register-of-future-voters
 
+#Ideas for groups running surveys
+
+-Collaborate! COnnect with other groups
+-Here's what we suggest about sharing the results
+-collective list of groups to reach out to 
+
+
 
