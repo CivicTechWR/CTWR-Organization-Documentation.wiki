@@ -14,3 +14,6 @@ Make a plan to vite
 Use our site to decide who to vote for
 
 
+THink with Jen about how to animate the site and who to reach out to get them engaged
+
+
